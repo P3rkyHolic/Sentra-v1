@@ -1,5 +1,3 @@
-# <div align="center">Amalgam Kaizer</div>
-# <div align="center">[![Discord](https://img.shields.io/discord/1227898008373297223?style=for-the-badge&color=blue&labelColor=grey&label=Discord&logo=discord)](https://discord.gg/pev7Yr27pN)</div>
 ## Update Changelog
 
 ### Recent Updates
